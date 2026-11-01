@@ -3,9 +3,9 @@
     "studygroup-v3@antigravity-ai.com": {
       "updates": [
         {
-          "version": "3.6.3",
+          "version": "3.6.4",
           "update_link": "https://raw.githubusercontent.com/guiltyassin13/nature-author-academicking-release/main/nature-author-academic-center.xpi",
-          "update_hash": "sha512:cb21db0ce14c8f5027f5cc3a355bedfc8a0892e5b798c5a73d6ce4a749af1c95baf3002f4b37959897c89d0c979df9289f0871cef5b4eaa0cc5f0d08fa6085f1",
+          "update_hash": "sha512:3927eb6e96aa1d3183ce4841ec5085c38bd39e86515686aaf7621f15884697b46cb8093862e934b9da50508aac7cf882829dcd58486219952c43c437ea14e1ac",
           "applications": {
             "zotero": {
               "strict_min_version": "6.999",
